@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: wraithbot-web
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CLIENT_ID
+        sync: false
+      - key: CLIENT_SECRET
+        sync: false
+      - key: DASHBOARD_URL
+        sync: false
+      - key: BOT_API_URL
+        sync: false
+      - key: API_KEY
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

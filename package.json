@@ -1,0 +1,17 @@
+{
+  "name": "wraithbot-web",
+  "version": "1.0.0",
+  "description": "Panel web de WraithBot (login con Discord y configuración del bot)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "cookie-session": "^2.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
